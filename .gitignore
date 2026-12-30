@@ -1,0 +1,12 @@
+*
+!.gitignore
+!README.md
+!LICENSE
+!frame.py
+
+!reference/
+!reference/measured.json
+!images/
+!images/render.png
+!stl/
+!stl/*
