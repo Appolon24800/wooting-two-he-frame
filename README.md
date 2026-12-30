@@ -4,6 +4,10 @@ A 3D-printed frame that clips onto a Wooting Two HE with the ISO layout. It rais
 
 ![Render of the frame on the keyboard](images/render.png)
 
+## Made by Opus 5.6
+
+This was a sort of benchmark for Claude Opus 5.6. It was not a one-shot: it took several rounds of feedback, test prints and caliper measurements, and the first full frame rubbed on the keys. The reprint fits.
+
 ## Print
 
 | File | Time | Filament |
